@@ -1,0 +1,26 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="PROMEDIO NOTAS"/>
+        <attribute name="authors" value="Personal"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-17 09:22:45 p.&#160;m."/>
+        <attribute name="created" value="UGVyc29uYWw7REVTS1RPUC1MMjZRN0ZUOzIwMjYtMDQtMTc7MDc6NTk6NDAgcC7CoG0uOzM0OTY="/>
+        <attribute name="edited" value="UGVyc29uYWw7REVTS1RPUC1MMjZRN0ZUOzIwMjYtMDQtMTc7MDk6MjI6NDUgcC7CoG0uOzE7MzYwMQ=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Promedio, Nota1, Nota2, Nota3" type="Integer" array="False" size=""/>
+            <output expression="&quot;Digite la Nota1, Digite la Nota2, Digite la nota 3&quot;" newline="True"/>
+            <output expression="&quot;Digite Nota1&quot;" newline="True"/>
+            <input variable="Nota1"/>
+            <output expression="&quot;Digite Nota2&quot;" newline="True"/>
+            <input variable="Nota2"/>
+            <output expression="&quot;Digite Nota3&quot;" newline="True"/>
+            <input variable="Nota3"/>
+            <assign variable="Promedio" expression="(Nota1+Nota2+Nota3)/3"/>
+            <output expression="&quot;Promedio es de &quot;&amp; Promedio" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

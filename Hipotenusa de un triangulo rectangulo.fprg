@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Hipotenusa de un triangulo rectangulo"/>
+        <attribute name="authors" value="Xiomara"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 04:53:08 p.&#8239;m."/>
+        <attribute name="created" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA0OjE1OjMxIHAu4oCvbS47MTEyMDM="/>
+        <attribute name="edited" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA0OjUzOjA4IHAu4oCvbS47MTsxMTMxNw=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Hipotenusa, cateto1, cateto2" type="Real" array="False" size=""/>
+            <output expression="&quot;ingresar el valor de cateto1&quot;" newline="True"/>
+            <input variable="cateto1"/>
+            <output expression="&quot;ingresar valor cateto2&quot;" newline="True"/>
+            <input variable="cateto2"/>
+            <assign variable="Hipotenusa" expression="sqrt(cateto1^2+cateto2^2)"/>
+            <output expression="&quot;la Hipotenusa del triangulo es &quot; &amp; Hipotenusa" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="Bicicleta"/>
+        <attribute name="authors" value="Xiomara"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 07:09:27 p.&#8239;m."/>
+        <attribute name="created" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA1OjE2OjM5IHAu4oCvbS47MTEyMTM="/>
+        <attribute name="edited" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA3OjA5OjI3IHAu4oCvbS47MTsxMTMyMg=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="Distancia, tiempo, minutos, horas, mnts, velocidad" type="Real" array="False" size=""/>
+            <output expression="&quot;inserte la distancia&quot;" newline="True"/>
+            <input variable="Distancia"/>
+            <output expression="&quot;inserte la velocidad&quot;" newline="True"/>
+            <input variable="velocidad"/>
+            <assign variable="tiempo" expression="Distancia/velocidad"/>
+            <assign variable="minutos" expression="tiempo*60"/>
+            <output expression="&quot;el tiempo necesario para recorrer su viaje en minutos es de &quot; &amp; minutos" newline="True"/>
+            <output expression="&quot;el tiempo necesario para recorrer su viaje en horas es de &quot; &amp; tiempo" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>

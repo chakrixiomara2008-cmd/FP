@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="venta de agua"/>
+        <attribute name="authors" value="Xiomara"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-24 07:29:13 p.&#8239;m."/>
+        <attribute name="created" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA0OjUzOjM3IHAu4oCvbS47MTEyMTE="/>
+        <attribute name="edited" value="WGlvbWFyYTtYSU9NQVJBX1YyMTsyMDI2LTA0LTI0OzA3OjI5OjEzIHAu4oCvbS47MjsxMTMyMA=="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="metros, precio, total" type="Real" array="False" size=""/>
+            <assign variable="precio" expression="100000"/>
+            <output expression="&quot;ingrese los metros cubicos que desea&quot;" newline="True"/>
+            <assign variable="total" expression="metros*precio"/>
+            <output expression="&quot;total a pagar es de $ &quot; &amp; total" newline="True"/>
+        </body>
+    </function>
+</flowgorithm>
